@@ -1,0 +1,17 @@
+{
+ "name": "wslb_pulda",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the reference",
+ "metric": "test F1 (positive class)",
+ "value": 0.0,
+ "chance": 0.0,
+ "first10_loss": 0.07329,
+ "last10_loss": 0.01867,
+ "gpu_h": 0.025,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 14:49",
+ "notes": "PULDA (Jiang et al. 2023): positive risk + label distribution alignment |E_U[sigmoid(f)] - prior| (weight 1) + entropy minimisation on U (weight 0.1); sigmoid loss; positive class G, prior 0.015, 4000 steps; seed 777"
+}
